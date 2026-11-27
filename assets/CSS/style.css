@@ -1,0 +1,11 @@
+:root {
+    --cor-primaria: #2563eb;
+    --cor-secundaria: #1e293b;
+    --cor-fundo: #e9eef5;
+    --cor-card: #ffffff;
+    --cor-texto: #334155;
+    --fonte-principal: Arial, Helvetica, sans-serif;
+    --tamanho-fonte: 1rem;
+    --espacamento: 20px;
+    --arredondamento: 8px;
+}
