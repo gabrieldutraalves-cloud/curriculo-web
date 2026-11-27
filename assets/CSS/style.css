@@ -9,3 +9,14 @@
     --espacamento: 20px;
     --arredondamento: 8px;
 }
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.5;
+}
+
+header {
+    background-color: var(--cor-secundaria);
+}
